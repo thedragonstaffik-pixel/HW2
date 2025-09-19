@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вспоминаем Азы</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Добро пожаловать в мое приложение!</h1>
+  
+  <p>Введите текст ниже и нажмите кнопку.</p>
+  
+  <!-- Форма для ввода -->
+  <form id="myForm">
+    <input type="text" id="myInput" placeholder="Ваш текст..." />
+    <button type="submit">Отправить</button>
+  </form>
+  
+  <!-- Место для сообщения -->
+  <div id="message"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
